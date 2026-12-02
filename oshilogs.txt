@@ -12,41 +12,53 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Risda =====
-[1]Risda       |22:14:13 | 01-12-2026| login OK @zrisdaa | score=3780 rank=2108
-[1]Risda       |22:14:13 | 01-12-2026| serverTime=2026-12-01T22:14:12.000Z local=2026-12-01T22:14:13.207Z
+[1]Risda       |18:55:04 | 02-12-2026| login OK @zrisdaa | score=3830 rank=2085
+[1]Risda       |18:55:04 | 02-12-2026| serverTime=2026-12-02T18:55:04.000Z local=2026-12-02T18:55:04.768Z
 --> [1]Risda menjalankan: Claim Daily
-[1]Risda       |22:14:14 | 01-12-2026| daily: OK +10 poin score=3790
---> [1]Risda menjalankan: Auto All Tasks (4 pending)
-[1]Risda       |22:14:16 | 01-12-2026| [1/4] 11cf68b8 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/zrisdaa/status/2127888752430477157
-[1]Risda       |22:14:16 | 01-12-2026| delay 10s...
-[1]Risda       |22:14:27 | 01-12-2026| [2/4] 826c8d44 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/zrisdaa/status/2127888825336745324
-[1]Risda       |22:14:27 | 01-12-2026| delay 10s...
-[1]Risda       |22:14:38 | 01-12-2026| [3/4] 72965619 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/zrisdaa/status/2127888768077084329
-[1]Risda       |22:14:38 | 01-12-2026| delay 10s...
-[1]Risda       |22:14:50 | 01-12-2026| [4/4] 8d0673cc (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/zrisdaa/status/2127888640416128573
-[1]Risda       |22:14:50 | 01-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Risda       |22:14:51 | 01-12-2026| [1/1] 11cf68b8 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2127700602088309 | proof=https://x.com/zrisdaa/status/2127888857509937615
+[1]Risda       |18:55:06 | 02-12-2026| daily: OK +10 poin score=3840
+--> [1]Risda menjalankan: Auto All Tasks (10 pending)
+[1]Risda       |18:55:07 | 02-12-2026| [1/10] 4826a2ce (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/zrisdaa/status/2128200825830623282
+[1]Risda       |18:55:07 | 02-12-2026| delay 10s...
+[1]Risda       |18:55:20 | 02-12-2026| [2/10] 19e0cd6e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/zrisdaa/status/2128201054133638168
+[1]Risda       |18:55:20 | 02-12-2026| delay 10s...
+[1]Risda       |18:55:32 | 02-12-2026| [3/10] d0bee7be (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/zrisdaa/status/2128200963723286025
+[1]Risda       |18:55:32 | 02-12-2026| delay 10s...
+[1]Risda       |18:55:43 | 02-12-2026| [4/10] 4dbb399e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/zrisdaa/status/2128201068517798796
+[1]Risda       |18:55:43 | 02-12-2026| delay 10s...
+[1]Risda       |18:55:55 | 02-12-2026| [5/10] 29889954 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/zrisdaa/status/2128200912140450640
+[1]Risda       |18:55:55 | 02-12-2026| delay 10s...
+[1]Risda       |18:56:07 | 02-12-2026| [6/10] ff371c30 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/zrisdaa/status/2128201162075038907
+[1]Risda       |18:56:07 | 02-12-2026| delay 10s...
+[1]Risda       |18:56:18 | 02-12-2026| [7/10] a885951c (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/zrisdaa/status/2128201085295482242
+[1]Risda       |18:56:18 | 02-12-2026| delay 10s...
+[1]Risda       |18:56:30 | 02-12-2026| [8/10] 00f2659d (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/zrisdaa/status/2128201264032657402
+[1]Risda       |18:56:30 | 02-12-2026| delay 10s...
+[1]Risda       |18:56:41 | 02-12-2026| [9/10] dffe85e8 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/zrisdaa/status/2128201425881489530
+[1]Risda       |18:56:41 | 02-12-2026| delay 10s...
+[1]Risda       |18:56:53 | 02-12-2026| [10/10] 38886cc5 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/zrisdaa/status/2128201385839013517
+[1]Risda       |18:56:53 | 02-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Risda       |18:56:54 | 02-12-2026| [1/1] 4826a2ce (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2128198907155145 | proof=https://x.com/zrisdaa/status/2128201321229079081
 --> [1]Risda menjalankan: Watch Anime
-[1]Risda       |22:14:52 | 01-12-2026| watch: semua video sudah completed
+[1]Risda       |18:56:54 | 02-12-2026| watch: semua video sudah completed
 --> [1]Risda menjalankan: Read Article
-[1]Risda       |22:14:53 | 01-12-2026| news: 35/35 artikel selesai dibaca
-[1]Risda       |22:14:54 | 01-12-2026| mint eligibility: {"userId":"1748178787953766400","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@zrisda","status":"submitted","revision":"6e5adc7f-f372-4504-ac4a-9b9216f32544","
-[1]Risda       |22:14:54 | 01-12-2026| news: semua artikel sudah dibaca
+[1]Risda       |18:56:56 | 02-12-2026| news: 35/35 artikel selesai dibaca
+[1]Risda       |18:56:56 | 02-12-2026| mint eligibility: {"userId":"1748178787953766400","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@zrisda","status":"submitted","revision":"6e5adc7f-f372-4504-ac4a-9b9216f32544","
+[1]Risda       |18:56:56 | 02-12-2026| news: semua artikel sudah dibaca
 --> [1]Risda menjalankan: Quiz Anime
 --> [1]Risda menjalankan: Music Missions (realtime, bisa lama!)
-[1]Risda       |22:14:55 | 01-12-2026| music: kedua misi sudah tercapai, stop
-[1]Risda       |22:14:56 | 01-12-2026| mission music-listens-10: sudah diklaim
-[1]Risda       |22:14:56 | 01-12-2026| mission music-minutes-30: sudah diklaim
-[1]Risda       |22:14:56 | 01-12-2026| mission anime-completed-3: sudah diklaim
+[1]Risda       |18:56:57 | 02-12-2026| music: kedua misi sudah tercapai, stop
+[1]Risda       |18:56:58 | 02-12-2026| mission music-listens-10: sudah diklaim
+[1]Risda       |18:56:58 | 02-12-2026| mission music-minutes-30: sudah diklaim
+[1]Risda       |18:56:58 | 02-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Risda menjalankan: Claim Missions
-[1]Risda       |22:14:56 | 01-12-2026| mission music-listens-10: sudah diklaim
-[1]Risda       |22:14:56 | 01-12-2026| mission music-minutes-30: sudah diklaim
-[1]Risda       |22:14:56 | 01-12-2026| mission anime-completed-3: sudah diklaim
+[1]Risda       |18:56:58 | 02-12-2026| mission music-listens-10: sudah diklaim
+[1]Risda       |18:56:58 | 02-12-2026| mission music-minutes-30: sudah diklaim
+[1]Risda       |18:56:58 | 02-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Risda menjalankan: Check Eligibility
 
 --- eligibility [1]Risda ---
-  @zrisdaa | score=3780 rank=2108
-  tasks    [################----] 18/22
+  @zrisdaa | score=3830 rank=2085
+  tasks    [##########----------] 11/21
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
@@ -57,17 +69,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Risda menjalankan: Read Manga
-[1]Risda       |22:14:58 | 01-12-2026| manga: 0/13 chapter belum completed
+[1]Risda       |18:57:01 | 02-12-2026| manga: 0/13 chapter belum completed
 --> [1]Risda menjalankan: Get Gift
-[1]Risda       |22:15:00 | 01-12-2026| gift: 3/12 belum diterima
-[1]Risda       |22:15:01 | 01-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Risda       |22:15:04 | 01-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Risda       |22:15:06 | 01-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Risda       |18:57:03 | 02-12-2026| gift: 3/12 belum diterima
+[1]Risda       |18:57:03 | 02-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Risda       |18:57:06 | 02-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Risda       |18:57:08 | 02-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Risda menjalankan: Setup Profile
-[1]Risda       |22:15:09 | 01-12-2026| profile: bio="https://x.com/zrisdaa" fav=yuki rewardAt=1791706348
-[1]Risda       |22:15:09 | 01-12-2026| profile: bonus sudah diklaim, skip
+[1]Risda       |18:57:11 | 02-12-2026| profile: bio="https://x.com/zrisdaa" fav=yuki rewardAt=1791706348
+[1]Risda       |18:57:11 | 02-12-2026| profile: bonus sudah diklaim, skip
 --> [1]Risda menjalankan: Bind Wallet
-[1]Risda       |22:15:09 | 01-12-2026| wallet: sudah terikat CEK4DmpT8j... (solana)
+[1]Risda       |18:57:12 | 02-12-2026| wallet: sudah terikat CEK4DmpT8j... (solana)
 
 == RINGKASAN ==
-- Risda: daily=claimed | tasks OK 5/5 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Risda: daily=claimed | tasks OK 11/11 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
